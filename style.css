@@ -1,0 +1,38 @@
+body{
+    font-family:  Arial, sans-serif;
+    padding: 15px;
+    background: whitesmoke;
+}
+
+h2{
+    text-align: center;
+    color: rgb(3, 3, 172);
+}
+
+#displyInput{
+border: 2px solid #0606f8;
+border-radius: 5px;
+justify-content: center;
+height: 28px;
+width: 300px;
+}
+
+button{
+    padding: 5px;
+    border-radius: 4px;
+    font-size: 13px;
+    border: 2px solid rgb(94, 94, 236);
+    width: 5rem;
+}
+button:hover{
+    background-color: steelblue;
+}
+#results{
+   border: 2px solid rgb(19, 19, 168);
+   margin-top: 20px;
+   border-radius: 15px;
+   padding: 11px;
+   padding-inline-start: 11px;
+   width: 40rem;
+   
+}
